@@ -5,7 +5,7 @@ const {
     createUser,
     updateUser,
     deleteUser
-} = require('../controllers/user.controller');
+} = require('../controllers/user.controller.js');
 router.get('/', getUsers);
 
 router.post('/', createUser);
